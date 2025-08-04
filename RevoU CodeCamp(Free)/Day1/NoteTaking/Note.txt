@@ -1,0 +1,61 @@
+
+- Content - 
+Talking about RevoU (Makrketing)
+
+SVP of Operation Ega Adi Surya 
+    - Sharing his carrer
+    - How digital industry is verry dynamic
+    - A lot of works role that people doesn't even know
+    - A lot of mismatch of industry demand and the current supply of worker skill
+    - Talking about Why RevoU
+
+
+Lecture Session (Introduction Of Web Engineering)
+: Speaker Fitra Rahmamuliani :
+
+    - Introduction about the speaker history 
+    - Definition of software engineering = Merancang mengembangkan menguji & memelihara aplkasi dan sistem perangkat lunak 
+    - Talk about kesalapahaman in software engineering, example communication is not importan, Too oversaturated supply of SE/Programmer, and etc
+    - Software Engineer Job
+        - Ensure Quality
+        - Minimize biaya and time
+        - Make efficient colaboration
+        - Make a Software that scalable and safe 
+        - Memenuhi kebutuhan pengguna & tujuan business
+    - Main Consept in SE
+        - Absraksi
+            - Menyembunyikan kerumitan hanya menampilkan detail yg diperlukan
+        - Modularity
+            - Memecah sistem jd bagian2 yg kecil & scallable
+        - Scallability
+        - Maintainability
+        - Collaboration
+            - Bisa bekerja sama menggunakan alat dan proses yg sama
+    - Tugas SE
+        - Mendesain & Rawat Software
+        - Testing & Evaluasi Software 
+        - Mengoptimasi speed & scalability
+        - Menulis & menguji kode
+        - Konsultasi ke klien,engineer, computer security & stakeholder lainya 
+    - There's technichal and soft skill required (Image1)
+    - Carrer Path (Image2)
+    - FullStack vs Frontend vs Backend vs Others (Image3)
+    - FE (Frontend) (Image4)
+        - HTML (Kerangka)
+        - CSS (Skin)
+        - JS (Otak/Otot)
+    - Software Development Cycle (Image5)
+        - Integration (menghubungkan frontend dgn data2 di backend)
+        - 
+    - After this I would take a note if there's a hiddent insight or great insight I hear. 
+    Other than that I would just capture the slide
+    - Version Control System and Repository
+        - VCS (image6)
+            - Using Git (image7)
+        - SourceCodeRepository (Image8)
+            - Like using google drive*
+        - DevTools
+            - VSC > Google Chrome > Git > GithubDesktop (Optional)
+        
+    - VisualStudio Tutorial (Setup)
+    
